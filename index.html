@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- CHANGE CLIENT SEO METADATA HERE -->
+    <title>Nexus | Enterprise Operations Platform</title>
+    <meta name="description" content="The all-in-one platform for modern teams to manage resources, automate workflows, and drive organizational growth.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://example.com/">
+    
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Nexus | Enterprise Operations Platform">
+    <meta property="og:description" content="The all-in-one platform for modern teams to manage resources, automate workflows, and drive organizational growth.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://example.com/assets/images/og-image.jpg">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Nexus Corporation",
+      "url": "https://example.com",
+      "logo": "https://example.com/assets/images/logo.png",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-555-0100",
+        "contactType": "customer service"
+      }
+    }
+    </script>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <!-- CHANGE CLIENT NAME/LOGO HERE -->
+            <a href="#" class="logo">NEXUS<span class="logo-accent">.</span></a>
+            
+            <nav class="nav-links" aria-label="Main Navigation">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#customers" class="nav-link">Customers</a>
+                <a href="#platform" class="nav-link">Platform</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18C8.68629 18 6 15.3137 6 12C6 8.68629 8.68629 6 12 6C15.3137 6 18 8.68629 18 12C18 15.3137 15.3137 18 12 18ZM12 16C14.2091 16 16 14.2091 16 12C16 9.79086 14.2091 8 12 8C9.79086 8 8 9.79086 8 12C8 14.2091 9.79086 16 12 16ZM11 1H13V4H11V1ZM11 20H13V23H11V20ZM3.51472 4.92893L4.92893 3.51472L7.05025 5.63604L5.63604 7.05025L3.51472 4.92893ZM16.9497 18.364L18.364 16.9497L20.4853 19.0711L19.0711 20.4853L16.9497 18.364ZM19.0711 3.51472L20.4853 4.92893L18.364 7.05025L16.9497 5.63604L19.0711 3.51472ZM5.63604 16.9497L7.05025 18.364L4.92893 20.4853L3.51472 19.0711L5.63604 16.9497ZM23 11V13H20V11H23ZM4 11V13H1V11H4Z"></path></svg>
+                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 7C10 10.866 13.134 14 17 14C18.9584 14 20.729 13.1957 21.9995 11.8965C22 11.9308 22 11.9654 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C12.0346 2 12.0692 2.00045 12.1035 2.00135C10.8043 3.27188 10 5.04157 10 7ZM4 12C4 16.4183 7.58172 20 12 20C15.0583 20 17.7158 18.2839 19.062 15.7621C18.4239 15.9189 17.728 16 17 16C12.0294 16 8 11.9706 8 7C8 6.272 8.08111 5.57608 8.23788 4.93801C5.71611 6.2842 4 8.94167 4 12Z"></path></svg>
+                </button>
+                <a href="#contact" class="btn btn-primary">
+                    Let's Talk
+                    <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </a>
+            </div>
+
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open Mobile Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobile-menu">
+        <nav class="mobile-nav-links">
+            <a href="#home" class="mobile-nav-link">Home</a>
+            <a href="#features" class="mobile-nav-link">Features</a>
+            <a href="#customers" class="mobile-nav-link">Customers</a>
+            <a href="#platform" class="mobile-nav-link">Platform</a>
+            <a href="#pricing" class="mobile-nav-link">Pricing</a>
+            <a href="#contact" class="mobile-nav-link">Contact</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="glass-orb glass-orb-1"></div>
+            <div class="glass-orb glass-orb-2"></div>
+            
+            <div class="container">
+                <div class="hero-content">
+                    <div class="badge reveal">
+                        <span class="badge-dot"></span>
+                        Nexus Platform 2.0 is live
+                    </div>
+                    
+                    <h1 class="hero-title reveal">
+                        STREAMLINE YOUR ENTERPRISE OPERATIONS.
+                    </h1>
+                    
+                    <p class="subtitle reveal">
+                        The all-in-one platform for modern teams to manage resources, automate complex workflows, and drive organizational growth securely.
+                    </p>
+                    
+                    <div class="hero-actions reveal">
+                        <a href="#contact" class="btn btn-primary">
+                            Request a Demo
+                            <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </a>
+                        <a href="#features" class="btn btn-secondary">
+                            Explore Platform
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dashboard CSS Abstract Visual -->
+            <div class="dashboard-mockup reveal">
+                <div class="mockup-header">
+                    <div class="mockup-dots">
+                        <div class="mockup-dot"></div>
+                        <div class="mockup-dot"></div>
+                        <div class="mockup-dot"></div>
+                    </div>
+                    <div style="width:60px; height:8px; background:var(--border-color); border-radius:4px;"></div>
+                </div>
+                <div style="display:flex; gap:16px;">
+                    <div style="width:100px; height:40px; background:var(--card-bg); border-radius:4px; border:1px solid var(--border-color);"></div>
+                    <div style="width:100px; height:40px; background:var(--card-bg); border-radius:4px; border:1px solid var(--border-color);"></div>
+                </div>
+                <div class="mockup-chart">
+                    <div class="mockup-bar" style="left:20px; height:40%;"></div>
+                    <div class="mockup-bar" style="left:80px; height:60%;"></div>
+                    <div class="mockup-bar" style="left:140px; height:35%;"></div>
+                    <div class="mockup-bar" style="left:200px; height:80%;"></div>
+                    <div class="mockup-bar" style="left:260px; height:100%;"></div>
+                    <div class="mockup-bar" style="left:320px; height:70%;"></div>
+                    <div class="mockup-bar" style="left:380px; height:90%;"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRUST BAR -->
+        <section class="trust-bar">
+            <div class="container">
+                <h2 class="trust-title">Trusted by forward-thinking organizations worldwide</h2>
+                <div class="trust-logos">
+                    <!-- Placeholder logos represented by text -->
+                    <span>ACME Corp</span>
+                    <span>GlobalTech</span>
+                    <span>Nexus Industries</span>
+                    <span>OmniSystems</span>
+                    <span>Vertex Solutions</span>
+                </div>
+            </div>
+        </section>
+        <!-- FEATURES SECTION -->
+        <section id="features" class="container">
+            <div class="text-center reveal">
+                <h2 class="section-title">Everything you need to run a smarter business.</h2>
+                <p class="subtitle">A unified platform combining data, automation, and security to power your entire operation.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Feature 01 -->
+                <article class="service-card card reveal">
+                    <div class="service-number">01 //</div>
+                    <div class="service-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                    </div>
+                    <h3>Workflow Automation</h3>
+                    <p>Eliminate manual tasks with our visual workflow builder. Automate routing, approvals, and data entry across departments.</p>
+                </article>
+
+                <!-- Feature 02 -->
+                <article class="service-card card reveal">
+                    <div class="service-number">02 //</div>
+                    <div class="service-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                    </div>
+                    <h3>Real-time Analytics</h3>
+                    <p>Make data-driven decisions instantly with customizable dashboards and predictive organizational metrics.</p>
+                </article>
+
+                <!-- Feature 03 -->
+                <article class="service-card card reveal">
+                    <div class="service-number">03 //</div>
+                    <div class="service-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                    </div>
+                    <h3>Enterprise Security</h3>
+                    <p>Bank-grade encryption, role-based access control, and comprehensive audit logs keep your data secure and compliant.</p>
+                </article>
+
+                <!-- Feature 04 -->
+                <article class="service-card card reveal">
+                    <div class="service-number">04 //</div>
+                    <div class="service-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                    </div>
+                    <h3>Seamless Integration</h3>
+                    <p>Connect seamlessly with your existing tech stack through our robust REST API and 200+ native integrations.</p>
+                </article>
+
+                <!-- Feature 05 -->
+                <article class="service-card card reveal">
+                    <div class="service-number">05 //</div>
+                    <div class="service-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+                    </div>
+                    <h3>Cloud Infrastructure</h3>
+                    <p>Built on highly available, geo-redundant cloud infrastructure guaranteeing 99.99% uptime for mission-critical operations.</p>
+                </article>
+
+                <!-- Feature 06 -->
+                <article class="service-card card reveal">
+                    <div class="service-number">06 //</div>
+                    <div class="service-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>
+                    </div>
+                    <h3>24/7 Global Support</h3>
+                    <p>Dedicated account managers and round-the-clock technical support ensuring your teams never face downtime.</p>
+                </article>
+            </div>
+        </section>>
+
+        <!-- WHY CHOOSE US -->
+        <section class="container">
+            <div class="split-layout">
+                <div class="split-left reveal">
+                    <h2 class="section-title">Built for the modern enterprise.</h2>
+                    <p class="subtitle">We engineer scalable infrastructure designed to eliminate bottlenecks, reduce costs, and drive sustainable organizational growth.</p>
+                </div>
+                <div class="split-right reveal">
+                    <div class="reasons-list">
+                        <div class="reason-item">
+                            <div class="reason-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </div>
+                            <div class="reason-content">
+                                <h3>Data-driven decisions</h3>
+                                <p>Consolidate your disparate data sources into a single source of truth for clear, actionable insights.</p>
+                            </div>
+                        </div>
+                        <div class="reason-item">
+                            <div class="reason-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </div>
+                            <div class="reason-content">
+                                <h3>Enterprise reliability</h3>
+                                <p>Guaranteed 99.99% uptime with rigorous disaster recovery protocols and continuous automated backups.</p>
+                            </div>
+                        </div>
+                        <div class="reason-item">
+                            <div class="reason-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </div>
+                            <div class="reason-content">
+                                <h3>Frictionless adoption</h3>
+                                <p>Intuitive interfaces and comprehensive onboarding mean your team is productive from day one, not day thirty.</p>
+                            </div>
+                        </div>
+                        <div class="reason-item">
+                            <div class="reason-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </div>
+                            <div class="reason-content">
+                                <h3>Focused on ROI</h3>
+                                <p>Our platform is measured by what it helps you achieve: reduced operational overhead and accelerated growth.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STATS SECTION -->
+        <section class="stats-section">
+            <div class="container stats-grid reveal" id="stats">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="15">0</div>
+                    <div class="stat-label">Global Offices</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="500" data-suffix="+">0</div>
+                    <div class="stat-label">Enterprise Clients</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="42">0</div>
+                    <div class="stat-label">Countries Served</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="99" data-suffix=".9%">0</div>
+                    <div class="stat-label">Uptime SLA</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CUSTOMERS / CASE STUDIES -->
+        <section id="customers" class="container">
+            <div class="reveal">
+                <span class="eyebrow">Customer Success</span>
+                <h2 class="section-title">How organizations scale with Nexus</h2>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Customer 01 -->
+                <div class="project-card reveal project-trigger" data-project="1">
+                    <div class="project-visual">
+                        <div class="project-placeholder"></div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">Logistics & Supply Chain</div>
+                        <h3 class="project-title">GlobalTech Logistics</h3>
+                        <p class="project-desc">GlobalTech consolidated 14 legacy systems into a single Nexus dashboard, drastically improving supply chain visibility.</p>
+                        <div class="project-results">-30% operational costs</div>
+                        <div>
+                            <span class="btn btn-ghost" style="padding-left:0">Read Customer Story <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Customer 02 -->
+                <div class="project-card reveal project-trigger" data-project="2">
+                    <div class="project-visual">
+                        <div class="project-placeholder" style="border-radius: 50%;"></div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">Financial Services</div>
+                        <h3 class="project-title">Acme Finance</h3>
+                        <p class="project-desc">Acme utilized our automated compliance engine to streamline international regulatory reporting across 12 jurisdictions.</p>
+                        <div class="project-results">200+ hours saved monthly</div>
+                        <div>
+                            <span class="btn btn-ghost" style="padding-left:0">Read Customer Story <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Customer 03 -->
+                <div class="project-card reveal project-trigger" data-project="3">
+                    <div class="project-visual">
+                        <div class="project-placeholder" style="transform: skewY(-5deg);"></div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">Healthcare Providers</div>
+                        <h3 class="project-title">Vertex Health</h3>
+                        <p class="project-desc">Vertex securely scaled their patient data management system to support a 300% increase in telemedicine appointments.</p>
+                        <div class="project-results">Zero security incidents</div>
+                        <div>
+                            <span class="btn btn-ghost" style="padding-left:0">Read Customer Story <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PLATFORM / PROCESS SECTION -->
+        <section id="platform" class="container">
+            <div class="text-center reveal">
+                <span class="eyebrow">Implementation</span>
+                <h2 class="section-title">Deploy in days, not months.</h2>
+            </div>
+            
+            <div class="process-grid reveal">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <h3>Integrate</h3>
+                    <p>Connect your existing databases, CRM, and ERP systems securely via our native connectors.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <h3>Configure</h3>
+                    <p>Map your internal workflows using our visual builder without writing a single line of code.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <h3>Automate</h3>
+                    <p>Activate intelligent routing, approval triggers, and real-time alerts across your organization.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <h3>Scale</h3>
+                    <p>Roll out across departments globally while maintaining strict governance and visibility.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS -->
+        <section class="testimonials-section">
+            <div class="container reveal">
+                <div class="carousel-container">
+                    <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21L16.09 14.915H14.017V9H19.983V14.915L17.91 21H14.017ZM5.017 21L7.09 14.915H5.017V9H10.983V14.915L8.91 21H5.017Z"></path></svg>
+                    
+                    <div class="carousel-track" id="testimonial-track">
+                        <!-- Testimonial 1 -->
+                        <div class="testimonial-card">
+                            <blockquote>"Nexus replaced three disparate legacy systems for us. The visibility we now have into our global operations is completely unprecedented."</blockquote>
+                            <div class="client-info">
+                                <div class="client-avatar"></div>
+                                <div class="client-name">Sarah Jenkins</div>
+                                <div class="client-role">VP of Operations, GlobalTech</div>
+                            </div>
+                        </div>
+                        <!-- Testimonial 2 -->
+                        <div class="testimonial-card">
+                            <blockquote>"Adopting the platform was incredibly smooth. Our compliance team automated weeks of manual reporting into a dashboard that updates in real-time."</blockquote>
+                            <div class="client-info">
+                                <div class="client-avatar"></div>
+                                <div class="client-name">Marcus Chen</div>
+                                <div class="client-role">CTO, Acme Finance</div>
+                            </div>
+                        </div>
+                        <!-- Testimonial 3 -->
+                        <div class="testimonial-card">
+                            <blockquote>"Security was our number one concern when migrating to the cloud. The Nexus architecture provided the exact compliance frameworks our industry demands."</blockquote>
+                            <div class="client-info">
+                                <div class="client-avatar"></div>
+                                <div class="client-name">Elena Rodriguez</div>
+                                <div class="client-role">Director of IT, Vertex Health</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-controls">
+                        <button class="carousel-btn prev-btn" aria-label="Previous testimonial">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                        </button>
+                        <div class="carousel-dots" id="carousel-dots">
+                            <button class="dot active" aria-label="Go to slide 1"></button>
+                            <button class="dot" aria-label="Go to slide 2"></button>
+                            <button class="dot" aria-label="Go to slide 3"></button>
+                        </div>
+                        <button class="carousel-btn next-btn" aria-label="Next testimonial">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING -->
+        <section id="pricing" class="container">
+            <div class="text-center reveal">
+                <span class="eyebrow">Service Tiers</span>
+                <h2 class="section-title">Transparent engagements for every stage.</h2>
+            </div>
+            
+            <div class="pricing-grid reveal">
+                <!-- Starter -->
+                <div class="pricing-card card">
+                    <h3>Starter</h3>
+                    <p class="pricing-desc">For small teams establishing automated operations.</p>
+                    <div class="pricing-price">$499<span style="font-size: 1rem; color: var(--text-secondary);">/mo</span></div>
+                    <ul class="pricing-features">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Up to 10 users</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Basic workflows</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Core integrations</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Email support</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> 99.9% uptime SLA</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary">Get Started</a>
+                </div>
+                
+                <!-- Professional -->
+                <div class="pricing-card card popular">
+                    <div class="popular-badge">RECOMMENDED</div>
+                    <h3>Professional</h3>
+                    <p class="pricing-desc">For growing organizations scaling their processes globally.</p>
+                    <div class="pricing-price">$999<span style="font-size: 1rem; color: var(--text-secondary);">/mo</span></div>
+                    <ul class="pricing-features">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Up to 50 users</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Advanced automation</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Custom dashboards</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Priority support</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Advanced security controls</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> API Access</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Start a Project</a>
+                </div>
+                
+                <!-- Enterprise -->
+                <div class="pricing-card card">
+                    <h3>Enterprise</h3>
+                    <p class="pricing-desc">For large corporations requiring dedicated resources.</p>
+                    <div class="pricing-price" style="font-size: 2.2rem; padding-top:0.5rem; margin-bottom: 2.3rem;">Custom</div>
+                    <ul class="pricing-features">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Unlimited users</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Dedicated cloud instance</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> 24/7 Phone support</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Custom integrations</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Dedicated success manager</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> On-premise options</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary">Contact Sales</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ SECTION -->
+        <section class="container reveal">
+            <div class="text-center">
+                <h2 class="section-title">Frequently asked questions</h2>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        How long does implementation typically take?
+                        <span class="faq-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Standard rollout takes 1 to 2 weeks for most organizations. Enterprise deployments with custom integrations generally require 4 to 6 weeks, supported fully by our onboarding team.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Does Nexus integrate with our existing ERP?
+                        <span class="faq-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Yes, Nexus features native integrations with SAP, Oracle, NetSuite, and Microsoft Dynamics, alongside a full REST API for custom connectivity.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Is our organizational data secure?
+                        <span class="faq-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Security is our priority. We are SOC 2 Type II compliant, utilize end-to-end AES-256 encryption, and enforce strict role-based access controls across all infrastructure.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Do you provide 24/7 technical support?
+                        <span class="faq-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            All Professional and Enterprise tiers include dedicated 24/7 global support, prioritizing critical issues with a guaranteed 1-hour response SLA.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FINAL CTA -->
+        <section class="cta-section reveal">
+            <div class="cta-bg"></div>
+            <div class="container">
+                <h2 class="section-title" style="font-size: clamp(2rem, 5vw, 3.5rem);">Ready to scale?</h2>
+                <p class="subtitle" style="margin-inline:auto; font-size: 1.25rem; max-width: 600px;">Let's engineer your next phase of growth.</p>
+                <div class="cta-actions">
+                    <a href="#contact" class="btn btn-primary">
+                        Start a Conversation
+                        <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                    <a href="#work" class="btn btn-secondary">View Our Work</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="container">
+            <div class="contact-grid reveal">
+                <div class="contact-info">
+                    <h2 class="section-title">Ready to modernize your operations?</h2>
+                    <p class="subtitle" style="margin-bottom: var(--spacing-lg);">Schedule a personalized demo to see how Nexus can streamline your workflows and reduce costs.</p>
+                    
+                    <div class="contact-block">
+                        <h4>Email</h4>
+                        <!-- CHANGE CONTACT EMAIL HERE -->
+                        <p><a href="mailto:hello@example.com">hello@example.com</a></p>
+                    </div>
+                    
+                    <div class="contact-block">
+                        <h4>Location</h4>
+                        <p>Bengaluru, India</p>
+                    </div>
+                    
+                    <div class="contact-block">
+                        <h4>Availability</h4>
+                        <p>Mon–Fri, 9am–6pm IST</p>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <!-- GitHub Pages compatible form via Formspree (Change action URL to your own) -->
+                    <!-- Or use a mailto fallback via javascript if action is empty -->
+                    <form class="contact-form" id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID_HERE" method="POST">
+                        <div class="form-success" id="form-success">
+                            Thanks! Your message has been received. We'll be in touch soon.
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" id="name" name="name" class="form-input" required placeholder="John Doe">
+                            <div class="form-error" id="name-error">Please enter your name.</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" id="email" name="email" class="form-input" required placeholder="john@company.com">
+                            <div class="form-error" id="email-error">Please enter a valid email address.</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company" class="form-label">Company (Optional)</label>
+                            <input type="text" id="company" name="company" class="form-input" placeholder="Your Company Name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea id="message" name="message" class="form-textarea" required placeholder="Tell us about your project..."></textarea>
+                            <div class="form-error" id="message-error">Please enter a message.</div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">
+                            Send Inquiry
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">NEXUS<span class="logo-accent">.</span></a>
+                    <p>The all-in-one platform for modern teams to manage resources and automate workflows securely.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Platform</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#platform">Integrations</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#">Changelog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#customers">Customers</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Social</h4>
+                    <ul>
+                        <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+                        <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+                        <li><a href="#" target="_blank" rel="noopener">X / Twitter</a></li>
+                        <li><a href="#" target="_blank" rel="noopener">Dribbble</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="copyright">
+                    &copy; 2026 Company Name. All rights reserved.
+                </div>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="#">Terms of Service</a>
+                </div>
+                <div class="footer-signature">
+                    Built with intention.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CASE STUDY MODAL -->
+    <div class="modal-overlay" id="case-study-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+            <div class="modal-body">
+                <div class="modal-visual" id="modal-visual"></div>
+                <h2 id="modal-title" style="margin-bottom: 0.5rem;">Project Name</h2>
+                <div class="project-category" id="modal-category" style="margin-bottom: 1.5rem;">Category</div>
+                
+                <div class="modal-grid">
+                    <div class="modal-main-content">
+                        <h3 style="margin-bottom: 0.5rem;">The Challenge</h3>
+                        <p id="modal-challenge" style="color: var(--text-secondary); margin-bottom: 1.5rem;">Project challenge description goes here.</p>
+                        
+                        <h3 style="margin-bottom: 0.5rem;">The Solution</h3>
+                        <p id="modal-solution" style="color: var(--text-secondary); margin-bottom: 1.5rem;">Project solution description goes here.</p>
+                    </div>
+                    
+                    <div class="modal-sidebar">
+                        <h4 style="font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem;">Results</h4>
+                        <div id="modal-results" class="project-results" style="display: block; margin-bottom: 1.5rem; font-size: 1.125rem;">Result</div>
+                        
+                        <h4 style="font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem;">Technologies</h4>
+                        <div class="modal-tags" id="modal-tags">
+                            <!-- Tags injected via JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

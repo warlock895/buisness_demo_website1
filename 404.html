@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found | Company Name</title>
+    <meta name="robots" content="noindex, follow">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .error-page {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .error-code {
+            font-size: clamp(6rem, 20vw, 12rem);
+            font-weight: 800;
+            line-height: 1;
+            color: var(--border-color);
+            margin-bottom: var(--spacing-sm);
+            letter-spacing: -0.05em;
+        }
+        .error-content {
+            position: relative;
+            z-index: 2;
+        }
+    </style>
+</head>
+<body>
+    <main class="error-page">
+        <div class="glass-orb glass-orb-1" style="background: var(--accent-color);"></div>
+        
+        <div class="container error-content reveal active">
+            <div class="error-code">404</div>
+            <h1 class="section-title">Page not found</h1>
+            <p class="subtitle" style="margin-inline:auto; margin-bottom: var(--spacing-md);">The page you are looking for doesn't exist or has been moved.</p>
+            <a href="index.html" class="btn btn-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-right:0.5rem;"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                Return to Home
+            </a>
+        </div>
+    </main>
+</body>
+</html>
